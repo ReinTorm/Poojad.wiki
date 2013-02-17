@@ -8,6 +8,6 @@ Hetkel on plaanis kasutata Google Appsi. Vajadusel kasutame teisi võimalusi.
 
 ## 3. Millist tarkvaralist infrastruktuuri plaanite lisaks aines kohustuslikule kasutada?
 
-Lisaks kohustuslikule infrastruktuurile kasutame kindlasti MySQL andmebaasi. 
+Lisaks kohustuslikule infrastruktuurile kasutame kindlasti MySQL andmebaasi ja Apache Tomcati rakendusserverit.
 
 
