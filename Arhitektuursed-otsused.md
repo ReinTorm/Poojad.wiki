@@ -1,9 +1,10 @@
 ## 1. Mis server-side keelt on rühm otsustanud kasutada?
-Kuule ei teagi päris. Eks vaatab seda.
 
+Server-side keelena kasutame Javat, kuna seda keelt valdavad kõik rühmaliikmed hetkel kõige paremini. 
 ## 2. Kuhu on plaanis paigaldada testkeskkond?
-No paneme sinna kuhu saab. Googleapp vms? Sinna kuhu Sillu pani.
 
-## 3. Millist tarkvaralist infrastruktuuri planaite lisaks aines kohustuslikule kasutada?
-So basically... aega on selle kiire asjaga.
+Hetkel on plaanis kasutata Google Appsi. Vajadusel kasutame teisi võimalusi. 
+
+## 3. Millist tarkvaralist infrastruktuuri plaanite lisaks aines kohustuslikule kasutada?
+
 
