@@ -1,1 +1,1 @@
-http://3valimine.appspot.com
+[3valimine](http://3valimine.appspot.com)
