@@ -1,1 +1,1 @@
-3valimine.appspot.com/index.html
+3valimine.appspot.com
