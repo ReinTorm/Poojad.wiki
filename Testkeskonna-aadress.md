@@ -1,1 +1,1 @@
-<a href="www.3valimine.appspot.com">3valimine.appspot.com</a>
+[3valimine.appspot.com][3valimine.appspot.com]
